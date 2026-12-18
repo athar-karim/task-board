@@ -36,6 +36,16 @@ Month-end work arrives from many places at once: email, Teams, calendar invites 
 
 **Screens in the Demo:** Today · Tasks · Plan · Recurring · Completed · Holidays · Achievements · About
 
+## KPIs Covered
+
+| KPI | What It Measures |
+| --- | --- |
+| **Overdue and Due Today** | Counts of tasks that are overdue or due today. |
+| **Waiting and Needs You** | Counts of tasks waiting on someone and tasks that need the owner. |
+| **Planned and Free Hours** | Hours planned against free hours by day across this week, next week and the two weeks after. |
+| **Completed Hours and Task Counts** | Done tasks by year, with hours, task counts, busiest month and top workstream. |
+| **Weekly Improve and Impact Hours** | Hours spent each week on improvement and impact work. |
+
 ## How It Works
 
 ```text
